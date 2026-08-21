@@ -4,59 +4,73 @@
 
 I am a Computer Science and Information Technology student at **SAGE University, Indore**, passionate about building practical applications using **Artificial Intelligence, Machine Learning, Generative AI, and Python**.
 
-I enjoy working on intelligent systems involving **LLMs, RAG pipelines, NLP, automation, and AI-powered applications**.
+I enjoy working with **LLMs, RAG pipelines, NLP, AI agents, automation, and AI-powered applications** while continuously improving my technical skills through hands-on projects.
 
 ---
 
 ## 🚀 About Me
 
-- 🎓 B.Tech in Computer Science & Information Technology
-- 🏫 SAGE University, Indore
-- 📚 Currently in Semester 5
-- 🤖 Interested in AI/ML, Generative AI and LLM applications
-- 🧠 Focused on RAG, NLP, Machine Learning and AI automation
-- 💻 Strong interest in Python-based AI applications
-- 🚀 Building practical AI projects and continuously improving my skills
+* 🎓 B.Tech in Computer Science & Information Technology
+* 🏫 SAGE University, Indore
+* 📚 Currently in Semester 5
+* 🤖 Interested in AI/ML, Generative AI, and LLM applications
+* 🧠 Focused on RAG, NLP, Machine Learning, and AI automation
+* 💻 Strong interest in Python-based AI applications
+* 🚀 Building practical AI projects and continuously improving my skills
 
 ---
 
 ## 🛠️ Technical Skills
 
 ### Programming
-- Python
-- SQL
+
+* Python
+* SQL
 
 ### Machine Learning & Deep Learning
-- Machine Learning
-- Deep Learning
-- TensorFlow
-- PyTorch
-- NLP
+
+* Machine Learning
+* Deep Learning
+* TensorFlow
+* PyTorch
+* NLP
 
 ### Generative AI
-- Generative AI
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- LangChain
-- LangGraph
-- Embeddings
+
+* Generative AI
+* Large Language Models (LLMs)
+* Retrieval-Augmented Generation (RAG)
+* LangChain
+* LangGraph
+* Embeddings
 
 ### Vector Databases & Data
-- FAISS
-- Qdrant
-- ChromaDB
-- MongoDB
+
+* FAISS
+* Qdrant
+* ChromaDB
+* MongoDB
 
 ### Backend & Application Development
-- FastAPI
-- Flask
-- Streamlit
+
+* FastAPI
+* Flask
+* Streamlit
 
 ### Tools & Platforms
-- Git
-- GitHub
-- AWS
-- GCP
+
+* Git
+* GitHub
+* AWS
+* GCP
+
+### Portfolio Development
+
+* React
+* Vite
+* JavaScript
+* CSS
+* Vercel
 
 ---
 
@@ -64,96 +78,110 @@ I enjoy working on intelligent systems involving **LLMs, RAG pipelines, NLP, aut
 
 ## 1. 🧠 Adaptive RAG System
 
-An intelligent Retrieval-Augmented Generation system designed to dynamically select retrieval strategies to improve answer relevance and reduce hallucinations.
+An adaptive **Retrieval-Augmented Generation** system that processes documents, creates embeddings, and retrieves relevant context using vector search to generate accurate and context-aware responses. The system combines retrieval, LLM-based generation, and backend APIs to build an intelligent document-based AI application.
 
 ### Key Features
 
-- Adaptive retrieval strategy
-- RAG-based question answering
-- LLM integration
-- Vector search
-- Document retrieval
-- AI-powered response generation
+* Adaptive retrieval workflow
+* Document processing and retrieval
+* Embedding generation
+* Vector similarity search
+* LLM-powered response generation
+* Context-aware question answering
+* Backend API integration
 
 ### Tech Stack
 
-`Python` `LangChain` `LangGraph` `FastAPI` `Qdrant` `MongoDB` `Streamlit`
+`Python` `LangChain` `LangGraph` `FAISS` `FastAPI` `MongoDB`
 
 ### 🔗 Project
 
-[![GitHub](https://img.shields.io/badge/GitHub-View%20Repository-black?style=for-the-badge&logo=github)](https://github.com/Pyadav231/Adaptive-Rag)
+[![GitHub](https://img.shields.io/badge/GitHub-View%20Repository-black?style=for-the-badge\&logo=github)](https://github.com/Pyadav231/Adaptive-Rag)
 
 ---
 
-## 2. 🎬 AI Video Generator
+## 2. 🔎 AI Research Agent
 
-An AI-powered video generation and automation project designed to transform ideas or text into generated video content through an automated workflow.
+An **LLM-powered research agent** that uses external APIs and intelligent retrieval to gather, analyze, and summarize information. The project demonstrates how LLMs, APIs, retrieval techniques, and backend services can be combined to automate AI-assisted research.
 
 ### Key Features
 
-- AI-generated content
-- Automated video creation
-- Text-to-speech generation
-- Image/visual processing
-- Video composition
-- Automated workflow
+* LLM-powered research
+* External API integration
+* Information gathering
+* Intelligent retrieval
+* Content processing
+* Automated summarization
+* AI-assisted research workflow
 
 ### Tech Stack
 
-`Python` `LLM` `FastAPI` `MoviePy` `gTTS` `Pillow`
+`Python` `LLMs` `APIs` `LangChain` `FastAPI`
 
 ### 🔗 Project
 
-[![GitHub](https://img.shields.io/badge/GitHub-View%20Repository-black?style=for-the-badge&logo=github)](https://github.com/Pyadav231/AI-Video-Generator)
+[![GitHub](https://img.shields.io/badge/GitHub-View%20Repository-black?style=for-the-badge\&logo=github)](https://github.com/Pyadav231/AI-Research_Agent)
 
 ---
 
-## 3. 🔎 AI Research Agent
+## 3. 📚 Personal Knowledge Assistant
 
-An AI-powered research assistant designed to gather, process and summarize information using Large Language Models and external APIs.
+A **RAG-based personal knowledge assistant** that allows users to interact with their own documents using natural language. Documents are processed and converted into embeddings so relevant information can be retrieved and used by an LLM to generate context-aware responses.
 
 ### Key Features
 
-- LLM-powered research
-- External API integration
-- Information gathering
-- Content processing
-- Automated summarization
+* Document-based question answering
+* Retrieval-Augmented Generation
+* Embedding-based search
+* Vector retrieval
+* Semantic search
+* Context-aware responses
+* Natural language interaction
 
 ### Tech Stack
 
-`Python` `LLMs` `APIs` `Generative AI`
+`Python` `LangChain` `RAG` `FastAPI` `FAISS` `MongoDB`
+
+### 🔗 Project
+
+[![GitHub](https://img.shields.io/badge/GitHub-View%20Repository-black?style=for-the-badge\&logo=github)](https://github.com/Pyadav231/Personal-knowledge-assistant)
 
 ---
 
-## 4. 📚 Personal Knowledge Assistant
+## 4. 🎬 AI Video Generator
 
-A RAG-based AI assistant that allows users to interact with their own documents using natural language.
+An **AI-powered video generation application** designed to automate parts of the content creation workflow by combining AI-generated content with video processing and generation capabilities.
 
 ### Key Features
 
-- Document-based question answering
-- Retrieval-Augmented Generation
-- Embedding-based search
-- Vector retrieval
-- Natural language interaction
+* AI-generated content
+* Automated video creation
+* AI-assisted content generation
+* Video processing
+* Image and visual processing
+* Automated content workflow
 
 ### Tech Stack
 
-`Python` `RAG` `LangChain` `FAISS` `Embeddings`
+`Python` `AI` `Generative AI`
+
+### 🔗 Project
+
+[![GitHub](https://img.shields.io/badge/GitHub-View%20Repository-black?style=for-the-badge\&logo=github)](https://github.com/Pyadav231/AI-Video-Generator)
 
 ---
 
 ## 5. 🪞 MyMirror – Multimodal AI
 
-A multimodal AI application combining emotion analysis, NLP and an interactive user interface.
+A multimodal AI application combining **emotion analysis, NLP, and an interactive user interface** to explore AI-powered human-computer interaction.
 
 ### Key Features
 
-- Multimodal AI interaction
-- Emotion analysis
-- NLP-based processing
-- Interactive user interface
+* Multimodal AI interaction
+* Emotion analysis
+* NLP-based processing
+* Interactive user interface
+* AI-powered user interaction
 
 ### Tech Stack
 
@@ -165,21 +193,21 @@ A multimodal AI application combining emotion analysis, NLP and an interactive u
 
 I am currently interested in opportunities such as:
 
-- 🤖 AI/ML Engineer
-- 🧠 Machine Learning Engineer
-- ✨ Generative AI Engineer
-- 🐍 Python Developer
-- 🔬 AI/ML Internships
+* 🤖 AI/ML Engineer
+* 🧠 Machine Learning Engineer
+* ✨ Generative AI Engineer
+* 🐍 Python Developer
+* 🔬 AI/ML Internships
 
-I am particularly interested in opportunities where I can work on **real-world AI/ML applications, LLMs, RAG systems and intelligent automation**.
+I am particularly interested in opportunities where I can work on **real-world AI/ML applications, LLMs, RAG systems, AI agents, and intelligent automation**.
 
 ---
 
 # 📜 Certifications
 
-- **100 Days of Code: The Complete Python Pro Bootcamp** – Udemy
-- **Databases and SQL for Data Science with Python**
-- **Data Analysis Using Python**
+* **100 Days of Code: The Complete Python Pro Bootcamp** — Udemy
+* **Databases and SQL for Data Science with Python**
+* **Data Analysis Using Python**
 
 ---
 
@@ -189,37 +217,30 @@ I am particularly interested in opportunities where I can work on **real-world A
 
 **B.Tech – Computer Science & Information Technology**
 
-Current Semester: **5th Semester**
+* Current Semester: **5th Semester**
+* Expected Graduation: **June 2028**
 
-Expected Graduation: **June 2028**
+### Academic Background
 
----
-
-# 📊 Academic Background
-
-| Qualification | Institution | Score |
-|---|---|---:|
-| Class 12 | Ram Lakhan Smarak Inter College | 73% |
-| Class 10 | Ram Lakhan Smarak Inter College | 78% |
+| Qualification | Institution                     | Score |
+| ------------- | ------------------------------- | ----: |
+| Class 12      | Ram Lakhan Smarak Inter College |   73% |
+| Class 10      | Ram Lakhan Smarak Inter College |   78% |
 
 ---
 
 # 🌐 Connect With Me
 
 <p align="left">
-
-<a href="mailto:yadavpawan3167@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/pawankumaryadav23/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Pyadav231" target="_blank">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
+  <a href="mailto:yadavpawan3167@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://www.linkedin.com/in/pawankumaryadav23/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/Pyadav231" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
 </p>
 
 📍 **Location:** Indore, Madhya Pradesh, India
@@ -230,17 +251,115 @@ Expected Graduation: **June 2028**
 
 # 📄 Resume
 
-You can find my latest resume in this repository.
+My latest resume is available in this repository.
 
-📌 **Resume:** `public/Resume.pdf`
+**Resume:** `public/Resume.pdf`
 
 ---
 
-# 🚀 Portfolio
+# 🌐 Portfolio
 
-My personal AI/ML portfolio showcases my projects, technical skills, experience and contact information.
+This repository contains my personal AI/ML portfolio website showcasing my:
 
-> Portfolio deployment link will be added after deployment.
+* Technical skills
+* AI/ML projects
+* Experience
+* Education
+* Certifications
+* Contact information
+
+The portfolio is built using **React + Vite** and deployed using **Vercel**.
+
+---
+
+# ⚙️ Run Locally
+
+### 1. Clone the repository
+
+```bash
+git clone <YOUR-PORTFOLIO-REPOSITORY-URL>
+```
+
+### 2. Navigate to the project
+
+```bash
+cd ai-ml-portfolio
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+The portfolio will be available at:
+
+```text
+http://localhost:5173
+```
+
+---
+
+# 🏗️ Build for Production
+
+```bash
+npm run build
+```
+
+The production build will be generated in the `dist` directory.
+
+---
+
+# 🚀 Deployment
+
+The portfolio can be deployed using **Vercel**.
+
+Typical deployment workflow:
+
+```text
+VS Code
+   ↓
+Git
+   ↓
+GitHub
+   ↓
+Vercel
+   ↓
+Live Portfolio
+```
+
+Every new push to the connected GitHub repository can trigger a new deployment.
+
+---
+
+# 📁 Project Structure
+
+```text
+ai-ml-portfolio/
+│
+├── public/
+│   ├── Resume.pdf
+│   └── ...
+│
+├── src/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+│
+├── .gitignore
+├── index.html
+├── package.json
+├── package-lock.json
+└── README.md
+```
 
 ---
 
@@ -248,20 +367,20 @@ My personal AI/ML portfolio showcases my projects, technical skills, experience 
 
 I am currently focusing on:
 
-- Generative AI
-- Large Language Models
-- Retrieval-Augmented Generation
-- AI Agents
-- Machine Learning
-- Deep Learning
-- NLP
-- AI Automation
-- Building production-ready AI applications
+* Generative AI
+* Large Language Models
+* Retrieval-Augmented Generation
+* AI Agents
+* Machine Learning
+* Deep Learning
+* NLP
+* AI Automation
+* Building production-ready AI applications
 
 ---
 
 ## ⭐ Thank You for Visiting!
 
-If you are interested in **AI/ML, Generative AI, RAG or intelligent applications**, feel free to connect with me.
+If you are interested in **AI/ML, Generative AI, RAG, LLM applications, or intelligent automation**, feel free to connect with me.
 
 **Let's build something intelligent together. 🤖🚀**
